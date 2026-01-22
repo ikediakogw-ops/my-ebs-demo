@@ -1,0 +1,12 @@
+{
+  "name": "beanstalk-signup-v1",
+  "version": "1.0.0",
+  "description": "Simple signup app for Elastic Beanstalk demo",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
